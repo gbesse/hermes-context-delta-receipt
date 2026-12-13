@@ -1,0 +1,18 @@
+{
+  "saved": [
+    {
+      "section": "facts",
+      "revision": 4
+    },
+    {
+      "section": "decisions",
+      "revision": 1
+    }
+  ],
+  "restored": [
+    {
+      "section": "facts",
+      "revision": 3
+    }
+  ]
+}

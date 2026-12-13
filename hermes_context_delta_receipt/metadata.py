@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Comparer les versions de contexte exportées pour une reprise Hermes', 'en': 'Compare exported context revisions for a Hermes resume', 'es': 'Comparar revisiones de contexto exportadas para reanudar Hermes'}

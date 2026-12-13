@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-context-delta-receipt"
+version = "0.1.0a1"
+description = "FR: Comparer les versions de contexte exportées pour une reprise Hermes | EN: Compare exported context revisions for a Hermes resume | ES: Comparar revisiones de contexto exportadas para reanudar Hermes"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+hermes-context-delta-receipt = "hermes_context_delta_receipt.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["hermes_context_delta_receipt*"]
